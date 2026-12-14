@@ -1,3 +1,5 @@
+> **Moved.** This repo now lives at [vcc-cohorts/cohorts-public](https://github.com/vcc-cohorts/cohorts-public), in the VCC Cohorts org. This copy is archived and read-only.
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner-light.svg">
   <img src="docs/assets/banner-dark.svg" alt="VCC cohorts. Your projects, public and private, wired to your profile." width="100%">
